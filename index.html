@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en" class="dark scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nazmul Islam (nazmul-d3v) — Full Stack Web & Software Developer</title>
+    <meta
+      name="description"
+      content="Portfolio of Nazmul Islam (nazmul-d3v) — Full Stack Web & Software Developer and CSE student at IUBAT, Dhaka. Building production web apps with React, TypeScript, ASP.NET, Node.js, and modern system design."
+    />
+    <meta
+      name="keywords"
+      content="Nazmul Islam, nazmul-d3v, Full Stack Developer, Software Developer, React Developer, ASP.NET, CSE IUBAT, Dhaka Bangladesh Portfolio"
+    />
+    <meta name="author" content="Nazmul Islam" />
+    <meta name="theme-color" content="#09090B" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Nazmul Islam — Full Stack Web & Software Developer" />
+    <meta
+      property="og:description"
+      content="Passionate Full Stack Developer & CSE student focused on building real-world web applications, clean UI/UX, React ecosystems, ASP.NET, Backend Architecture, and System Design."
+    />
+    <meta property="og:image" content="/avatar.jpg" />
+    <meta property="og:locale" content="en_US" />
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:creator" content="@Nazmuldev_02" />
+    <meta name="twitter:title" content="Nazmul Islam (nazmul-d3v) — Full Stack Developer" />
+    <meta
+      name="twitter:description"
+      content="Building real-world web applications with React, TypeScript, ASP.NET, and modern backend architecture."
+    />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- Google Fonts: Inter & JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Prevent FOUC: apply dark/light theme before first paint -->
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem('nazmul-portfolio-theme');
+          var theme = stored === 'light' || stored === 'dark' ? stored : 'dark';
+          var root = document.documentElement;
+          if (theme === 'dark') {
+            root.classList.add('dark');
+            root.style.colorScheme = 'dark';
+          } else {
+            root.classList.remove('dark');
+            root.style.colorScheme = 'light';
+          }
+        } catch (e) {
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
+  </head>
+  <body
+    class="bg-[#FAFAFA] text-[#09090B] dark:bg-[#09090B] dark:text-[#FAFAFA] font-sans antialiased selection:bg-indigo-500/25 selection:text-indigo-400 transition-colors duration-300"
+  >
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
